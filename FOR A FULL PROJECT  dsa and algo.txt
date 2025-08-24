@@ -1,0 +1,159 @@
+FOR A FULL PROJECT - 
+
+FRONTEND- HTML, CSS, JAVASCRIPT, ANGULAR, REACT JS
+
+BACKEND- data structures and algorithm,JAVA, SPRINGBOOT, SPRINGCORE., express js and node js
+
+DATABASE- MySQL databases(SQL BASED DAATABASE.), no sql database- mongodb(JSON FORMAT DATA)- JAVA SCRIPT OBJECT NOTATION
+
+CLOUD SERVICES- AWS, GOOGLE CLOUD, AZURE
+VERSION CONTROL SYSTEM- GIT 
+
+1. DISTRIBUTED VERSION CONTROL SYSTEM- GIT  -pull abd push method
+2. CENTRALISED VERSION CONTROL SYSTEM -VSN
+
+
+
+view layer-----> controller layer----> service layer(business logic )----> model----> database layer.
+
+
+TWO WAY DATA BINDING- TWO WAYS DATAS ARE GOING AND COMING.
+
+
+
+
+                                                                    BINARY TREES
+
+ 
+
+IT IS A FUNDAMENTAL DATA STRUCTURE THAT HAVE ONE ROOT NODE AND IT HAS N NO OF SUB NODES AND EACH ONE IS CONNECTED WITH THE ROOT NODE AND SUB NODE.
+THAT FORMS A TREE LIKE STRUCVTURE THAT'S WHY IT IS CALLED A BINARY TREE.
+
+it is mainly used for traversal or traversing.
+1. in -order binary tree traversal- first the left child will be visualised, then node itself and after that the right child has been visualised.
+
+left--->root...> right.
+2. pre order binary tree traversal
+3. post order binary tree traversal.
+4. level order binary tree traversal.
+5. special binary tree traversal.
+
+
+
+in order syntax- 
+
+class Node{
+int data;
+node left, right;
+
+Node(int item){
+
+data= item;
+left= right= null;
+}
+}
+
+class in_order{
+
+public static void inordertraversal(Node root){
+if(root== null) return;
+
+// traverse the left subtree
+inordertraversal(root.left);
+
+s.o.p(root.data +"");
+
+// traverse the right subtree
+inordertraversal(root.right);
+s.o.p(root.data +"");
+
+
+public static void main (String args[]){
+
+
+Node root= new Node(2);
+root.left=new Node(1);
+root.right=new Node(3);
+root.left.left=new Node(4);
+root.left.right= new Node(5);
+root.right.right= new Node(6);
+root.right.left= new Node(x);
+root.right.right= new Node(y);
+
+sop("in order traversal" );
+inordertraversal(root);
+sop("");
+
+output- 4,1,5,2,3,x,y,6
+
+
+                                              PRIORITY QUEUE
+
+1,2,3,4,5
+
+3,1,2,4,5
+
+3,5,1,2,4
+
+
+
+GPAPH- 
+
+x axis(2)- node
+y axis(3)- node
+
+edge- (2,3) weight of the edge- 4,5,7
+
+(4-----5---0), (8---->9)
+
+connected graph- all the nodes are connected
+disconnected-  atleast one node is not connected.
+
+
+
+IT WILL BE ALWAYS THE ABSTRACT ALGORITHM, DATA STRUCTURE.
+
+
+FACEBOOK- DITRECTED GRAPH.
+INSTAGRAM- UNDIRECTED GRAPH.
+
+EDGES- we have two nodes. and two nodes are connected to each other with one single line segment. that is called one edge.
+
+
+
+DIRECTED CYCLIC GRAPH- DCG
+DIRECTED ACYCLIC GRAPH- DAG
+
+
+1.DFS- DEPTH FIRST SEARCH- WE STARTING FROM ONE NODE (ROOT NODE/starting node)AND THROUGH TRAVERSE IT WILL GO TO ITS NEIGHBOURS(NEAREST REACHABLE CONNECTED NODES)and VISITED ALL THE NODES WITH THE HELP OF THE FUNCTION OF TRAVERSE AND BACKTRACKING.- IT WILL FOLLOW FIFO MANNER
+
+
+
+2. DFS- backtracking, recursion, stack(push and pop element)
+
+
+
+BFS-Breadth first search - FIFO NATURE
+
+
+
+3. EDGE LIST -(3,5), (1,2), (2,3),(3,4),(5,6)
+a. adjacency matrix
+b. edge
+c list
+
+
+
+[123]
+[456]
+[789]
+
+
+
+
+
+
+
+
+
+
